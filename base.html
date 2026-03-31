@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- SEO Meta Tags -->
+    <title>{% block title %}UniMap Consultancy – Study Abroad Experts in Bangladesh{% endblock %}</title>
+    <meta name="description" content="{% block meta_description %}UniMap Consultancy is a leading study abroad consultancy in Bangladesh helping students study in UK, Canada, Australia, Europe and Malaysia. Get expert guidance today.{% endblock %}">
+    <meta name="keywords" content="{% block meta_keywords %}study abroad consultancy in Bangladesh, study in UK from Bangladesh, study in Canada, overseas education consultant, UniMap Consultancy{% endblock %}">
+    <meta name="author" content="UniMap Consultancy">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="{% block og_title %}UniMap Consultancy – Your Global Education Partner{% endblock %}">
+    <meta property="og:description" content="Expert study abroad consultancy helping Bangladeshi students achieve their international education dreams.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="{{ url_for('static', filename='images/logo.png') }}">
+
+    <!-- Canonical -->
+    <link rel="canonical" href="https://www.unimapconsultancy.com{{ request.path }}">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="{{ url_for('static', filename='images/logo.png') }}">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- AOS Animation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    {% block extra_head %}{% endblock %}
+</head>
+<body>
+
+    <!-- Flash Messages -->
+    {% with messages = get_flashed_messages(with_categories=true) %}
+    {% if messages %}
+    <div class="flash-container">
+        {% for category, message in messages %}
+        <div class="flash-message flash-{{ category }}">
+            <i class="fas fa-check-circle"></i> {{ message }}
+            <button class="flash-close" onclick="this.parentElement.remove()"><i class="fas fa-times"></i></button>
+        </div>
+        {% endfor %}
+    </div>
+    {% endif %}
+    {% endwith %}
+
+    <!-- Sticky Navigation -->
+    <nav class="navbar" id="mainNavbar">
+        <div class="nav-container">
+            <a href="{{ url_for('home') }}" class="nav-logo">
+                <img src="{{ url_for('static', filename='images/logo.png') }}" alt="UniMap Consultancy Logo" width="130" height="60">
+            </a>
+
+            <div class="nav-links" id="navLinks">
+                <a href="{{ url_for('home') }}" class="nav-link {% if page=='home' %}active{% endif %}">Home</a>
+                <a href="{{ url_for('about') }}" class="nav-link {% if page=='about' %}active{% endif %}">About</a>
+                <div class="nav-dropdown">
+                    <a href="{{ url_for('destinations') }}" class="nav-link {% if page=='destinations' %}active{% endif %}">Destinations <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="{{ url_for('destinations') }}#uk"><span>🇬🇧</span> Study in UK</a>
+                        <a href="{{ url_for('destinations') }}#canada"><span>🇨🇦</span> Study in Canada</a>
+                        <a href="{{ url_for('destinations') }}#australia"><span>🇦🇺</span> Study in Australia</a>
+                        <a href="{{ url_for('destinations') }}#europe"><span>🇪🇺</span> Study in Europe</a>
+                        <a href="{{ url_for('destinations') }}#malaysia"><span>🇲🇾</span> Study in Malaysia</a>
+                    </div>
+                </div>
+                <a href="{{ url_for('services') }}" class="nav-link {% if page=='services' %}active{% endif %}">Services</a>
+                <a href="{{ url_for('blog') }}" class="nav-link {% if page=='blog' %}active{% endif %}">Blog</a>
+                <a href="{{ url_for('contact') }}" class="nav-link {% if page=='contact' %}active{% endif %}">Contact</a>
+                <a href="{{ url_for('apply') }}" class="nav-cta">Apply Now</a>
+            </div>
+
+            <button class="nav-hamburger" id="hamburger" aria-label="Toggle Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Content -->
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col footer-brand">
+                <img src="{{ url_for('static', filename='images/logo.png') }}" alt="UniMap Consultancy" width="150">
+                <p>UniMap Consultancy is Bangladesh's trusted partner for international education. We help ambitious students turn their global education dreams into reality.</p>
+                <div class="footer-social">
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://wa.me/8801766357703" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="{{ url_for('home') }}">Home</a></li>
+                    <li><a href="{{ url_for('about') }}">About Us</a></li>
+                    <li><a href="{{ url_for('services') }}">Our Services</a></li>
+                    <li><a href="{{ url_for('destinations') }}">Destinations</a></li>
+                    <li><a href="{{ url_for('blog') }}">Blog</a></li>
+                    <li><a href="{{ url_for('contact') }}">Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Study Destinations</h4>
+                <ul>
+                    <li><a href="{{ url_for('destinations') }}#uk">🇬🇧 Study in UK</a></li>
+                    <li><a href="{{ url_for('destinations') }}#canada">🇨🇦 Study in Canada</a></li>
+                    <li><a href="{{ url_for('destinations') }}#australia">🇦🇺 Study in Australia</a></li>
+                    <li><a href="{{ url_for('destinations') }}#europe">🇪🇺 Study in Europe</a></li>
+                    <li><a href="{{ url_for('destinations') }}#malaysia">🇲🇾 Study in Malaysia</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-map-marker-alt"></i> House No #12, Road No# 04, Vatara Kali Mondir Road, Vatara-1212, Dhaka</li>
+                    <li><i class="fas fa-phone"></i> <a href="tel:+8801766357703">+880 1766357703</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:unimapconsultancybd@gmail.com">unimapconsultancybd@gmail.com</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:apply.unimap@gmail.com">apply.unimap@gmail.com</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2024 UniMap Consultancy. All Rights Reserved. | Designed with ❤️ for Bangladeshi Students</p>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/8801766357703?text=Hello%20UniMap%20Consultancy%2C%20I%20want%20to%20inquire%20about%20studying%20abroad."
+       class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+        <span class="whatsapp-tooltip">Chat with Us!</span>
+    </a>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/11.0.5/swiper-bundle.min.js"></script>
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+    {% block extra_scripts %}{% endblock %}
+</body>
+</html>

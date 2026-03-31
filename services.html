@@ -1,0 +1,243 @@
+{% extends "base.html" %}
+
+{% block title %}Our Services – Student Counseling, Visa, Scholarship & More | UniMap Consultancy{% endblock %}
+{% block meta_description %}UniMap Consultancy offers complete study abroad services: free student counseling, university selection, visa processing, scholarship guidance, SOP writing, and pre-departure briefing in Bangladesh.{% endblock %}
+
+{% block content %}
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="container" style="position:relative;z-index:2;">
+        <div class="breadcrumb">
+            <a href="{{ url_for('home') }}">Home</a>
+            <i class="fas fa-chevron-right" style="font-size:0.7rem;"></i>
+            <span>Services</span>
+        </div>
+        <h1>Our Services</h1>
+        <p>End-to-end study abroad services designed to take you from initial counseling to stepping onto your university campus — with confidence.</p>
+    </div>
+</section>
+
+<!-- SERVICES INTRO -->
+<section class="section">
+    <div class="container">
+        <div class="center" data-aos="fade-up">
+            <span class="section-label">What We Offer</span>
+            <h2 class="section-title">Comprehensive Study Abroad Support</h2>
+            <p class="section-subtitle">At UniMap Consultancy, we believe every student deserves personalized, expert guidance. Our suite of services is designed to remove every barrier between you and your international education dream.</p>
+        </div>
+    </div>
+</section>
+
+<!-- DETAILED SERVICE CARDS -->
+<section class="section section-alt" style="padding-top:0;">
+    <div class="container">
+
+        <!-- Service 1: Counseling -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:60px 0;border-bottom:1px solid rgba(0,0,0,0.06);">
+            <div data-aos="fade-right">
+                <div class="service-icon" style="margin-bottom:20px;"><i class="fas fa-user-graduate"></i></div>
+                <span class="section-label">Service 01</span>
+                <h2 style="font-size:1.8rem;margin-bottom:16px;">Free Student Counseling</h2>
+                <p>Your study abroad journey begins with a free, no-obligation counseling session with one of our certified education consultants. We take time to understand your academic background, career aspirations, budget, and preferred lifestyle to create a personalized education roadmap just for you.</p>
+                <br>
+                <p>During counseling, we analyze your academic transcripts, discuss potential study destinations, identify the most suitable programs, and give you a realistic overview of costs, timelines, and opportunities — all at absolutely no charge.</p>
+                <ul class="intro-list" style="margin-top:16px;">
+                    <li><i class="fas fa-check-circle"></i> 100% free initial consultation</li>
+                    <li><i class="fas fa-check-circle"></i> In-person and online sessions available</li>
+                    <li><i class="fas fa-check-circle"></i> Certified, experienced counselors</li>
+                    <li><i class="fas fa-check-circle"></i> Personalized education plan provided</li>
+                </ul>
+            </div>
+            <div style="background:linear-gradient(135deg,var(--dark),#1a0000);border-radius:var(--radius-lg);height:280px;display:flex;align-items:center;justify-content:center;font-size:6rem;" data-aos="fade-left">🎓</div>
+        </div>
+
+        <!-- Service 2: University Selection -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:60px 0;border-bottom:1px solid rgba(0,0,0,0.06);">
+            <div style="background:linear-gradient(135deg,var(--dark),#1a0000);border-radius:var(--radius-lg);height:280px;display:flex;align-items:center;justify-content:center;font-size:6rem;" data-aos="fade-right">🏛️</div>
+            <div data-aos="fade-left">
+                <div class="service-icon" style="margin-bottom:20px;"><i class="fas fa-university"></i></div>
+                <span class="section-label">Service 02</span>
+                <h2 style="font-size:1.8rem;margin-bottom:16px;">University Selection & Shortlisting</h2>
+                <p>Choosing the right university is one of the most critical decisions you'll make. Our counselors analyze your academic profile, IELTS scores, work experience, and career goals to shortlist universities that offer the best fit — balancing prestige, acceptance probability, affordability, and post-graduation outcomes.</p>
+                <br>
+                <p>We don't recommend universities that won't benefit you. Our shortlisting is based on data, experience, and genuine care for your future — not commission structures.</p>
+                <ul class="intro-list" style="margin-top:16px;">
+                    <li><i class="fas fa-check-circle"></i> Profile-matched university shortlist</li>
+                    <li><i class="fas fa-check-circle"></i> Safe + target + reach universities</li>
+                    <li><i class="fas fa-check-circle"></i> Ranking, fees, and career outcome analysis</li>
+                    <li><i class="fas fa-check-circle"></i> Access to 50+ partner universities</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Service 3: Application Processing -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:60px 0;border-bottom:1px solid rgba(0,0,0,0.06);">
+            <div data-aos="fade-right">
+                <div class="service-icon" style="margin-bottom:20px;"><i class="fas fa-file-alt"></i></div>
+                <span class="section-label">Service 03</span>
+                <h2 style="font-size:1.8rem;margin-bottom:16px;">Application Processing</h2>
+                <p>University applications can be complex, with strict deadlines, specific document requirements, and multiple submission portals. Our team manages the entire application process on your behalf — ensuring every application is submitted correctly, completely, and on time.</p>
+                <br>
+                <p>We handle UCAS applications for UK, Ontario Colleges, direct university portals, and agent systems — so you can focus on preparing for your exciting journey abroad.</p>
+                <ul class="intro-list" style="margin-top:16px;">
+                    <li><i class="fas fa-check-circle"></i> Complete application management</li>
+                    <li><i class="fas fa-check-circle"></i> Deadline tracking and reminders</li>
+                    <li><i class="fas fa-check-circle"></i> Document review and verification</li>
+                    <li><i class="fas fa-check-circle"></i> Offer letter follow-up and negotiation</li>
+                </ul>
+            </div>
+            <div style="background:linear-gradient(135deg,var(--dark),#1a0000);border-radius:var(--radius-lg);height:280px;display:flex;align-items:center;justify-content:center;font-size:6rem;" data-aos="fade-left">📋</div>
+        </div>
+
+        <!-- Service 4: Scholarship -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:60px 0;border-bottom:1px solid rgba(0,0,0,0.06);">
+            <div style="background:linear-gradient(135deg,var(--dark),#1a0000);border-radius:var(--radius-lg);height:280px;display:flex;align-items:center;justify-content:center;font-size:6rem;" data-aos="fade-right">🏆</div>
+            <div data-aos="fade-left">
+                <div class="service-icon" style="margin-bottom:20px;"><i class="fas fa-medal"></i></div>
+                <span class="section-label">Service 04</span>
+                <h2 style="font-size:1.8rem;margin-bottom:16px;">Scholarship Guidance</h2>
+                <p>Making international education financially accessible is at the heart of what we do. Our scholarship specialists identify all available scholarships, grants, bursaries, and fee waivers you're eligible for — based on your academic merit, nationality, and chosen program.</p>
+                <br>
+                <p>We have helped students save millions of taka by securing scholarships ranging from 10% to 100% tuition reduction. We guide you through the entire scholarship application process.</p>
+                <ul class="intro-list" style="margin-top:16px;">
+                    <li><i class="fas fa-check-circle"></i> Comprehensive scholarship research</li>
+                    <li><i class="fas fa-check-circle"></i> Merit and need-based scholarship applications</li>
+                    <li><i class="fas fa-check-circle"></i> Government and university funding guidance</li>
+                    <li><i class="fas fa-check-circle"></i> Scholarship essay and interview preparation</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Service 5: SOP & Docs -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:60px 0;border-bottom:1px solid rgba(0,0,0,0.06);">
+            <div data-aos="fade-right">
+                <div class="service-icon" style="margin-bottom:20px;"><i class="fas fa-pen-fancy"></i></div>
+                <span class="section-label">Service 05</span>
+                <h2 style="font-size:1.8rem;margin-bottom:16px;">SOP & Documentation Support</h2>
+                <p>A compelling Statement of Purpose (SOP) can make or break your university application. Our professional writing team crafts personalized, authentic SOPs that reflect your unique story, academic journey, and future goals — tailored to each university's specific requirements.</p>
+                <br>
+                <p>We also assist with recommendation letters, CV/resume writing, personal statements, and all supporting documents required for your application and visa.</p>
+                <ul class="intro-list" style="margin-top:16px;">
+                    <li><i class="fas fa-check-circle"></i> Custom SOP writing for each university</li>
+                    <li><i class="fas fa-check-circle"></i> Reference letter guidance</li>
+                    <li><i class="fas fa-check-circle"></i> CV and academic resume preparation</li>
+                    <li><i class="fas fa-check-circle"></i> Document authentication and attestation</li>
+                </ul>
+            </div>
+            <div style="background:linear-gradient(135deg,var(--dark),#1a0000);border-radius:var(--radius-lg);height:280px;display:flex;align-items:center;justify-content:center;font-size:6rem;" data-aos="fade-left">✍️</div>
+        </div>
+
+        <!-- Service 6: Visa -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:60px 0;border-bottom:1px solid rgba(0,0,0,0.06);">
+            <div style="background:linear-gradient(135deg,var(--dark),#1a0000);border-radius:var(--radius-lg);height:280px;display:flex;align-items:center;justify-content:center;font-size:6rem;" data-aos="fade-right">🛂</div>
+            <div data-aos="fade-left">
+                <div class="service-icon" style="margin-bottom:20px;"><i class="fas fa-passport"></i></div>
+                <span class="section-label">Service 06</span>
+                <h2 style="font-size:1.8rem;margin-bottom:16px;">Visa Processing Assistance</h2>
+                <p>With a 98% visa success rate, UniMap Consultancy's visa team is one of the most trusted in Bangladesh. We provide comprehensive visa assistance — from preparing and reviewing all documents to coaching you for embassy interviews and appointment scheduling.</p>
+                <br>
+                <p>Our visa experts are up-to-date with the latest immigration rules and policies of UK, Canada, Australia, Schengen countries, and Malaysia — ensuring your application meets every requirement.</p>
+                <ul class="intro-list" style="margin-top:16px;">
+                    <li><i class="fas fa-check-circle"></i> Complete visa document preparation</li>
+                    <li><i class="fas fa-check-circle"></i> Financial document guidance (bank statements)</li>
+                    <li><i class="fas fa-check-circle"></i> Visa interview coaching and preparation</li>
+                    <li><i class="fas fa-check-circle"></i> 98% first-attempt visa success rate</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Service 7: Pre-Departure -->
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;padding:60px 0;">
+            <div data-aos="fade-right">
+                <div class="service-icon" style="margin-bottom:20px;"><i class="fas fa-plane-departure"></i></div>
+                <span class="section-label">Service 07</span>
+                <h2 style="font-size:1.8rem;margin-bottom:16px;">Pre-Departure Briefing</h2>
+                <p>Going abroad for the first time can be overwhelming. Our comprehensive pre-departure briefing sessions prepare you for everything you'll encounter — from airport procedures and accommodation to banking, SIM cards, cultural adjustment, and academic life at your new university.</p>
+                <br>
+                <p>We connect you with our alumni network so you have friendly faces to greet you in your new country. You're never alone when you're a UniMap student.</p>
+                <ul class="intro-list" style="margin-top:16px;">
+                    <li><i class="fas fa-check-circle"></i> Country-specific orientation sessions</li>
+                    <li><i class="fas fa-check-circle"></i> Accommodation finding assistance</li>
+                    <li><i class="fas fa-check-circle"></i> Banking and SIM card setup guidance</li>
+                    <li><i class="fas fa-check-circle"></i> Alumni network introductions</li>
+                </ul>
+            </div>
+            <div style="background:linear-gradient(135deg,var(--dark),#1a0000);border-radius:var(--radius-lg);height:280px;display:flex;align-items:center;justify-content:center;font-size:6rem;" data-aos="fade-left">✈️</div>
+        </div>
+
+    </div>
+</section>
+
+<!-- OUR PROCESS -->
+<section class="section">
+    <div class="container">
+        <div class="center" data-aos="fade-up">
+            <span class="section-label">How It Works</span>
+            <h2 class="section-title">Our Simple 6-Step Process</h2>
+            <p class="section-subtitle">We've simplified the entire study abroad process into 6 clear, manageable steps — so you always know what comes next.</p>
+        </div>
+        <div style="max-width:700px;margin:48px auto 0;">
+            <div class="process-step" data-aos="fade-up" data-aos-delay="0">
+                <div class="step-num">01</div>
+                <div class="step-content">
+                    <h3>Free Initial Counseling</h3>
+                    <p>Book your free session with our certified counselor. We assess your profile, discuss goals, and outline the best study destinations and programs for you.</p>
+                </div>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="60">
+                <div class="step-num">02</div>
+                <div class="step-content">
+                    <h3>University & Program Selection</h3>
+                    <p>We shortlist 3–6 universities perfectly matched to your profile, covering safe choices and aspirational options across your preferred countries.</p>
+                </div>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="120">
+                <div class="step-num">03</div>
+                <div class="step-content">
+                    <h3>Documentation & SOP Preparation</h3>
+                    <p>Our team prepares your complete application package including transcripts, SOP, recommendation letters, CV, and all required supporting documents.</p>
+                </div>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="180">
+                <div class="step-num">04</div>
+                <div class="step-content">
+                    <h3>University Application Submission</h3>
+                    <p>We submit your applications and track them actively. Upon receiving offer letters, we help you evaluate and select the best option for your future.</p>
+                </div>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="240">
+                <div class="step-num">05</div>
+                <div class="step-content">
+                    <h3>Visa Application & Interview Prep</h3>
+                    <p>After securing your offer letter, our visa experts prepare a rock-solid visa application and coach you for any interviews required by the embassy.</p>
+                </div>
+            </div>
+            <div class="process-step" data-aos="fade-up" data-aos-delay="300">
+                <div class="step-num">06</div>
+                <div class="step-content">
+                    <h3>Pre-Departure Briefing & Support</h3>
+                    <p>Once your visa is approved, we guide you through everything from booking flights to settling into your new home abroad — and connect you with our alumni network.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container" style="position:relative;z-index:2;">
+        <div data-aos="zoom-in">
+            <h2>Ready to Get Started?</h2>
+            <p>Book your free counseling session today and let UniMap Consultancy map your route to global education excellence.</p>
+            <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+                <a href="{{ url_for('apply') }}" class="btn-white"><i class="fas fa-paper-plane"></i> Apply Now – Free</a>
+                <a href="{{ url_for('contact') }}" class="btn-outline" style="color:var(--white);border-color:rgba(255,255,255,0.4);">
+                    <i class="fas fa-calendar"></i> Book Counseling Session
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

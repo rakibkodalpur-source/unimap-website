@@ -1,0 +1,127 @@
+{% extends "base.html" %}
+
+{% block title %}Study Abroad Blog – Tips, Guides & News for Bangladeshi Students | UniMap Consultancy{% endblock %}
+{% block meta_description %}Read expert study abroad tips, IELTS guides, visa updates, scholarship news, and destination guides for Bangladeshi students. Stay informed with UniMap Consultancy's blog.{% endblock %}
+
+{% block content %}
+
+<!-- PAGE HERO -->
+<section class="blog-hero page-hero">
+    <div class="container" style="position:relative;z-index:2;">
+        <div class="breadcrumb">
+            <a href="{{ url_for('home') }}">Home</a>
+            <i class="fas fa-chevron-right" style="font-size:0.7rem;"></i>
+            <span>Blog</span>
+        </div>
+        <h1>Study Abroad Blog</h1>
+        <p>Expert tips, visa updates, scholarship guides, and destination insights — everything a Bangladeshi student needs to plan their global education journey.</p>
+    </div>
+</section>
+
+<!-- BLOG GRID -->
+<section class="section">
+    <div class="container">
+
+        <!-- Categories -->
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:40px;" data-aos="fade-up">
+            <button style="padding:8px 20px;border-radius:50px;border:2px solid var(--red);background:var(--red);color:#fff;font-weight:600;font-size:0.85rem;cursor:pointer;">All Articles</button>
+            <button style="padding:8px 20px;border-radius:50px;border:2px solid rgba(0,0,0,0.1);background:transparent;color:var(--text);font-weight:600;font-size:0.85rem;cursor:pointer;">IELTS Tips</button>
+            <button style="padding:8px 20px;border-radius:50px;border:2px solid rgba(0,0,0,0.1);background:transparent;color:var(--text);font-weight:600;font-size:0.85rem;cursor:pointer;">Visa Guides</button>
+            <button style="padding:8px 20px;border-radius:50px;border:2px solid rgba(0,0,0,0.1);background:transparent;color:var(--text);font-weight:600;font-size:0.85rem;cursor:pointer;">Scholarships</button>
+            <button style="padding:8px 20px;border-radius:50px;border:2px solid rgba(0,0,0,0.1);background:transparent;color:var(--text);font-weight:600;font-size:0.85rem;cursor:pointer;">UK</button>
+            <button style="padding:8px 20px;border-radius:50px;border:2px solid rgba(0,0,0,0.1);background:transparent;color:var(--text);font-weight:600;font-size:0.85rem;cursor:pointer;">Canada</button>
+            <button style="padding:8px 20px;border-radius:50px;border:2px solid rgba(0,0,0,0.1);background:transparent;color:var(--text);font-weight:600;font-size:0.85rem;cursor:pointer;">Australia</button>
+            <button style="padding:8px 20px;border-radius:50px;border:2px solid rgba(0,0,0,0.1);background:transparent;color:var(--text);font-weight:600;font-size:0.85rem;cursor:pointer;">Europe</button>
+        </div>
+
+        <div class="grid-3">
+            {% set articles = [
+                ("📝", "IELTS Tips", "January 15, 2025", "5 min read",
+                 "How to Score 7+ in IELTS: The Complete Guide for Bangladeshi Students",
+                 "IELTS band score 7 or above is the gateway to top universities worldwide. This comprehensive guide covers all four modules — Listening, Reading, Writing, and Speaking — with proven strategies specifically tailored for Bangladeshi students. Discover expert tips, common mistakes to avoid, and a structured 3-month study plan.",
+                 "ielts-guide"),
+                ("🇨🇦", "Canada", "February 3, 2025", "7 min read",
+                 "Canada Study Permit 2025: New Rules, Requirements & Timeline for Bangladeshis",
+                 "Canada has updated its study permit regulations in 2025. This guide covers all the latest changes including the new cap system, proof of funds requirements, and how Bangladeshi students can maximize their chances of approval under the new IRCC framework.",
+                 "canada-study-permit-2025"),
+                ("💰", "Scholarships", "February 20, 2025", "6 min read",
+                 "Top 10 Scholarships for Bangladeshi Students Studying in Europe (2025 List)",
+                 "Studying in Europe doesn't have to break the bank. We've compiled the 10 most accessible and highest-value scholarships available for Bangladeshi students planning to study in Denmark, Finland, Sweden, Netherlands, Malta, and Cyprus in 2025.",
+                 "europe-scholarships-bangladeshi"),
+                ("🇬🇧", "UK", "March 1, 2025", "8 min read",
+                 "UK Student Visa (Tier 4) Application Guide 2025 – Step by Step for Bangladeshis",
+                 "Applying for a UK Student Visa from Bangladesh requires careful preparation. This step-by-step guide covers the Confirmation of Acceptance for Studies (CAS), financial requirements, English language proof, immigration health surcharge, and how to book your biometrics appointment.",
+                 "uk-student-visa-guide"),
+                ("🇦🇺", "Australia", "March 10, 2025", "6 min read",
+                 "Australia Temporary Graduate Visa (485): Everything Bangladeshi Students Need to Know",
+                 "The Temporary Graduate Visa (subclass 485) is one of Australia's most valuable post-study benefits. Learn about the Graduate Work stream, Post-Study Work stream, eligibility requirements, and how to transition from a student visa to PR via skilled migration pathways.",
+                 "australia-485-visa"),
+                ("🏠", "Living Abroad", "March 18, 2025", "5 min read",
+                 "Cost of Living Abroad for Bangladeshi Students: UK vs Canada vs Australia vs Malaysia",
+                 "Budgeting is crucial for studying abroad. This detailed comparison breaks down the monthly cost of living — accommodation, food, transport, and entertainment — for Bangladeshi students in UK, Canada, Australia, and Malaysia, helping you plan your finances realistically.",
+                 "cost-of-living-comparison"),
+                ("📄", "SOP Writing", "March 22, 2025", "4 min read",
+                 "How to Write a Perfect Statement of Purpose (SOP) for Study Abroad Applications",
+                 "Your Statement of Purpose is your chance to make a memorable impression on admissions committees. Learn the proven SOP structure, do's and don'ts, common mistakes, and get inspired by examples from our students who secured offers from top UK and Canadian universities.",
+                 "sop-writing-guide"),
+                ("🇲🇾", "Malaysia", "March 25, 2025", "5 min read",
+                 "Why Malaysia is a Smart Choice for Bangladeshi Students in 2025 – Full Guide",
+                 "Malaysia offers world-class education at a fraction of the cost of Western countries. Discover why thousands of Bangladeshi students choose Malaysia annually — from tuition fee comparisons, scholarship availability, job opportunities, to the Muslim-friendly lifestyle.",
+                 "malaysia-study-guide"),
+                ("🎯", "University", "March 28, 2025", "7 min read",
+                 "How to Choose the Right University Abroad: 10 Critical Factors to Consider",
+                 "With thousands of universities across the world, how do you choose the right one? Our expert counselors break down the 10 most important factors every Bangladeshi student should evaluate — from QS rankings and course content to post-graduation employment rates and visa success.",
+                 "choosing-right-university")
+            ] %}
+
+            {% for emoji, tag, date, read_time, title, excerpt, slug in articles %}
+            <article class="blog-card" data-aos="fade-up" data-aos-delay="{{ loop.index0 % 3 * 80 }}">
+                <div class="blog-img">
+                    {{ emoji }}
+                    <span class="blog-tag">{{ tag }}</span>
+                </div>
+                <div class="blog-body">
+                    <div class="blog-meta">
+                        <i class="fas fa-calendar"></i> {{ date }}
+                        &nbsp;·&nbsp;
+                        <i class="fas fa-clock"></i> {{ read_time }}
+                    </div>
+                    <h3><a href="#">{{ title }}</a></h3>
+                    <p>{{ excerpt[:150] }}...</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+            {% endfor %}
+        </div>
+
+        <!-- Load More -->
+        <div class="center" style="margin-top:48px;" data-aos="fade-up">
+            <button class="btn-outline" style="border-color:var(--red);color:var(--red);">
+                <i class="fas fa-refresh"></i> Load More Articles
+            </button>
+        </div>
+    </div>
+</section>
+
+<!-- NEWSLETTER SIGNUP -->
+<section class="section section-dark">
+    <div class="container">
+        <div class="center" data-aos="zoom-in">
+            <span class="section-label">Newsletter</span>
+            <h2 class="section-title" style="color:var(--white);">Stay Updated on Study Abroad News</h2>
+            <p style="color:rgba(255,255,255,0.7);margin-bottom:36px;max-width:500px;margin-left:auto;margin-right:auto;">
+                Get the latest visa updates, scholarship deadlines, and study abroad tips delivered directly to your inbox. Join 2,000+ Bangladeshi students already subscribed.
+            </p>
+            <div style="display:flex;gap:12px;max-width:480px;margin:0 auto;flex-wrap:wrap;justify-content:center;">
+                <input type="email" placeholder="Enter your email address"
+                       style="flex:1;padding:14px 20px;border-radius:50px;border:none;outline:none;font-size:0.95rem;min-width:220px;">
+                <button class="btn-primary" style="border:none;white-space:nowrap;">
+                    <i class="fas fa-bell"></i> Subscribe
+                </button>
+            </div>
+            <p style="font-size:0.78rem;color:rgba(255,255,255,0.4);margin-top:12px;">No spam ever. Unsubscribe anytime.</p>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

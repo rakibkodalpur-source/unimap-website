@@ -1,0 +1,503 @@
+{% extends "base.html" %}
+
+{% block title %}UniMap Consultancy – Study Abroad Experts in Bangladesh | UK, Canada, Australia, Europe{% endblock %}
+{% block meta_description %}UniMap Consultancy is Bangladesh's most trusted study abroad consultancy. Get expert guidance to study in UK, Canada, Australia, Europe & Malaysia. Free counseling available!{% endblock %}
+{% block meta_keywords %}study abroad consultancy Bangladesh, study in UK from Bangladesh, study in Canada from Bangladesh, overseas education consultant Dhaka, study in Australia, UniMap Consultancy{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+<section class="hero" aria-label="Hero Banner">
+    <div class="hero-particles"></div>
+    <div class="hero-container container">
+        <div class="hero-text" data-aos="fade-right">
+            <div class="hero-badge">
+                <i class="fas fa-star"></i>
+                Bangladesh's #1 Study Abroad Consultancy
+            </div>
+            <h1 class="hero-title">
+                Study Abroad with <span class="highlight">UniMap</span> Consultancy – Your Trusted Partner for Global Education
+            </h1>
+            <p class="hero-subtitle">
+                We help ambitious Bangladeshi students unlock world-class education opportunities in UK, Canada, Australia, Europe & Malaysia — from application to visa, we're with you every step of the way.
+            </p>
+            <div class="hero-actions">
+                <a href="{{ url_for('apply') }}" class="btn-primary">
+                    <i class="fas fa-paper-plane"></i> Apply Now — It's Free
+                </a>
+                <a href="{{ url_for('contact') }}" class="btn-outline">
+                    <i class="fas fa-phone-alt"></i> Talk to a Counselor
+                </a>
+            </div>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <div class="number" data-count="500" data-suffix="+">0+</div>
+                    <div class="label">Students Placed</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="number" data-count="10" data-suffix="+">0+</div>
+                    <div class="label">Partner Countries</div>
+                </div>
+                <div class="hero-stat">
+                    <div class="number" data-count="98" data-suffix="%">0%</div>
+                    <div class="label">Visa Success Rate</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-visual" data-aos="fade-left">
+            <div class="hero-globe">
+                <div class="hero-globe-inner">🌍</div>  
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- STATS BAND -->
+<div class="stats-band" data-aos="fade-up">
+    <div class="container">
+        <div class="stats-row">
+            <div class="stat-item">
+                <div class="num" data-count="500" data-suffix="+">500+</div>
+                <div class="lab">Students Placed Abroad</div>
+            </div>
+            <div class="stat-item">
+                <div class="num" data-count="50" data-suffix="+">50+</div>
+                <div class="lab">Partner Universities</div>
+            </div>
+            <div class="stat-item">
+                <div class="num" data-count="10" data-suffix="+">10+</div>
+                <div class="lab">Study Destinations</div>
+            </div>
+            <div class="stat-item">
+                <div class="num" data-count="98" data-suffix="%">98%</div>
+                <div class="lab">Visa Success Rate</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- INTRO / ABOUT PREVIEW -->
+<section class="section" aria-labelledby="about-preview-heading">
+    <div class="container">
+        <div class="intro-section">
+            <div class="intro-visual" data-aos="fade-right">
+                <span style="position:relative;z-index:1;">🎓</span>
+            </div>
+            <div class="intro-text" data-aos="fade-left">
+                <span class="section-label">About UniMap Consultancy</span>
+                <h2 id="about-preview-heading">Your Gateway to World-Class International Education</h2>
+                <p>UniMap Consultancy is a premier study abroad consultancy based in Dhaka, Bangladesh, dedicated to helping students achieve their dream of studying at top universities across the UK, Canada, Australia, Europe, and Malaysia.</p>
+                <p>With a team of experienced education consultants and strong partnerships with hundreds of accredited universities, we provide end-to-end guidance — from choosing the right university to landing in your dream country.</p>
+                <ul class="intro-list">
+                    <li><i class="fas fa-check-circle"></i> Certified and experienced education counselors</li>
+                    <li><i class="fas fa-check-circle"></i> Partnerships with 50+ top universities worldwide</li>
+                    <li><i class="fas fa-check-circle"></i> 98% visa success rate — one of the highest in Bangladesh</li>
+                    <li><i class="fas fa-check-circle"></i> Free initial counseling sessions</li>
+                    <li><i class="fas fa-check-circle"></i> Support from application to post-arrival</li>
+                </ul>
+                <a href="{{ url_for('about') }}" class="btn-primary" style="display:inline-flex;margin-top:8px;">
+                    Learn More About Us <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- POPULAR DESTINATIONS -->
+<section class="section section-alt" aria-labelledby="destinations-heading">
+    <div class="container">
+        <div class="center" data-aos="fade-up">
+            <span class="section-label">Study Destinations</span>
+            <h2 id="destinations-heading" class="section-title">Popular Study Destinations</h2>
+            <p class="section-subtitle">Explore top study destinations with world-class universities, vibrant student life, and excellent career prospects after graduation.</p>
+        </div>
+
+        <div class="dest-grid" data-aos="fade-up" data-aos-delay="100">
+            <a href="{{ url_for('destinations') }}#uk" class="dest-card">
+                <div class="dest-card-flag">🇬🇧</div>
+                <div class="dest-card-body">
+                    <h3>Study in UK</h3>
+                    <p>World-ranked universities. Post-Study Work Visa. 2-year stay back option for graduates.</p>
+                    <span class="dest-card-link">Explore <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="{{ url_for('destinations') }}#canada" class="dest-card">
+                <div class="dest-card-flag">🇨🇦</div>
+                <div class="dest-card-body">
+                    <h3>Study in Canada</h3>
+                    <p>Multicultural society. PGWP up to 3 years. Pathway to Permanent Residency.</p>
+                    <span class="dest-card-link">Explore <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="{{ url_for('destinations') }}#australia" class="dest-card">
+                <div class="dest-card-flag">🇦🇺</div>
+                <div class="dest-card-body">
+                    <h3>Study in Australia</h3>
+                    <p>High-quality education. Post-Study Work visa. Beautiful lifestyle and career opportunities.</p>
+                    <span class="dest-card-link">Explore <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="{{ url_for('destinations') }}#europe" class="dest-card">
+                <div class="dest-card-flag">🇩🇰</div>
+                <div class="dest-card-body">
+                    <h3>Study in Denmark</h3>
+                    <p>Free tuition for some programs. High quality of life. Strong job market in Europe.</p>
+                    <span class="dest-card-link">Explore <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="{{ url_for('destinations') }}#europe" class="dest-card">
+                <div class="dest-card-flag">🇫🇮</div>
+                <div class="dest-card-body">
+                    <h3>Study in Finland</h3>
+                    <p>Top-ranked education system. Vibrant student culture. Welcoming international community.</p>
+                    <span class="dest-card-link">Explore <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="{{ url_for('destinations') }}#europe" class="dest-card">
+                <div class="dest-card-flag">🇸🇪</div>
+                <div class="dest-card-body">
+                    <h3>Study in Sweden</h3>
+                    <p>Innovative research environment. English-taught programs. Nordic work-life balance.</p>
+                    <span class="dest-card-link">Explore <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="{{ url_for('destinations') }}#europe" class="dest-card">
+                <div class="dest-card-flag">🇳🇱</div>
+                <div class="dest-card-body">
+                    <h3>Study in Netherlands</h3>
+                    <p>1,900+ English programs. Innovative tech hub. Orientation Year for job seekers.</p>
+                    <span class="dest-card-link">Explore <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="{{ url_for('destinations') }}#europe" class="dest-card">
+                <div class="dest-card-flag">🇲🇹</div>
+                <div class="dest-card-body">
+                    <h3>Study in Malta</h3>
+                    <p>Affordable European education. English-speaking EU country. Warm Mediterranean lifestyle.</p>
+                    <span class="dest-card-link">Explore <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="{{ url_for('destinations') }}#europe" class="dest-card">
+                <div class="dest-card-flag">🇨🇾</div>
+                <div class="dest-card-body">
+                    <h3>Study in Cyprus</h3>
+                    <p>EU member state. Low cost of living. High-quality programs in English medium.</p>
+                    <span class="dest-card-link">Explore <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+            <a href="{{ url_for('destinations') }}#malaysia" class="dest-card">
+                <div class="dest-card-flag">🇲🇾</div>
+                <div class="dest-card-body">
+                    <h3>Study in Malaysia</h3>
+                    <p>Affordable fees. Globally recognized degrees. Muslim-friendly environment.</p>
+                    <span class="dest-card-link">Explore <i class="fas fa-arrow-right"></i></span>
+                </div>
+            </a>
+        </div>
+
+        <div class="center" style="margin-top:40px;" data-aos="fade-up">
+            <a href="{{ url_for('destinations') }}" class="btn-primary">
+                View All Destinations <i class="fas fa-globe"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- SERVICES OVERVIEW -->
+<section class="section" aria-labelledby="services-heading">
+    <div class="container">
+        <div class="center" data-aos="fade-up">
+            <span class="section-label">What We Offer</span>
+            <h2 id="services-heading" class="section-title">Our Expert Services</h2>
+            <p class="section-subtitle">From the moment you think about studying abroad to the day you land in your new country, UniMap Consultancy is your dedicated partner.</p>
+        </div>
+
+        <div class="grid-3" style="margin-top:48px;">
+            <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="service-icon"><i class="fas fa-user-graduate"></i></div>
+                <h3>Free Student Counseling</h3>
+                <p>Our certified education consultants evaluate your academic profile, career goals, and budget to create a personalized roadmap for your study abroad journey.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="80">
+                <div class="service-icon"><i class="fas fa-university"></i></div>
+                <h3>University Selection</h3>
+                <p>We shortlist the best universities that match your profile, ensuring high acceptance chances and strong return on your educational investment.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="160">
+                <div class="service-icon"><i class="fas fa-file-alt"></i></div>
+                <h3>Application Processing</h3>
+                <p>We handle the complete university application process — from filling forms to submitting documents — ensuring everything is done accurately and on time.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="service-icon"><i class="fas fa-medal"></i></div>
+                <h3>Scholarship Guidance</h3>
+                <p>Our experts help you identify and apply for scholarships, grants, and financial aid to make studying abroad affordable and accessible.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="80">
+                <div class="service-icon"><i class="fas fa-pen-fancy"></i></div>
+                <h3>SOP & Documentation</h3>
+                <p>We craft compelling Statements of Purpose, recommendation letters, and ensure your complete documentation package presents you in the strongest light.</p>
+            </div>
+            <div class="service-card" data-aos="fade-up" data-aos-delay="160">
+                <div class="service-icon"><i class="fas fa-passport"></i></div>
+                <h3>Visa Processing</h3>
+                <p>Our 98% visa success rate speaks for itself. We prepare your visa application meticulously and coach you for interviews to ensure approval.</p>
+            </div>
+        </div>
+
+        <div class="center" style="margin-top:40px;" data-aos="fade-up">
+            <a href="{{ url_for('services') }}" class="btn-primary">
+                View All Services <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="section section-dark" aria-labelledby="why-heading">
+    <div class="container">
+        <div data-aos="fade-up">
+            <span class="section-label">Why UniMap?</span>
+            <h2 id="why-heading" class="section-title" style="color:var(--white);">Why Choose UniMap Consultancy?</h2>
+            <p class="section-subtitle" style="color:rgba(255,255,255,0.65);">We're not just consultants — we're your education partners, mentors, and biggest advocates throughout your international education journey.</p>
+        </div>
+        <div class="why-grid" style="margin-top:40px;">
+            <div class="why-item" data-aos="fade-up" data-aos-delay="0">
+                <div class="why-icon"><i class="fas fa-award"></i></div>
+                <div>
+                    <h3>Certified & Experienced Counselors</h3>
+                    <p>Our team comprises certified education consultants with years of experience in international admissions and visa processing.</p>
+                </div>
+            </div>
+            <div class="why-item" data-aos="fade-up" data-aos-delay="80">
+                <div class="why-icon"><i class="fas fa-handshake"></i></div>
+                <div>
+                    <h3>Official University Partnerships</h3>
+                    <p>We have direct partnerships with 50+ globally recognized universities, giving our students access to exclusive application benefits.</p>
+                </div>
+            </div>
+            <div class="why-item" data-aos="fade-up" data-aos-delay="0">
+                <div class="why-icon"><i class="fas fa-chart-line"></i></div>
+                <div>
+                    <h3>98% Visa Success Rate</h3>
+                    <p>Our meticulous documentation and preparation process ensures one of the highest visa approval rates among all consultancies in Bangladesh.</p>
+                </div>
+            </div>
+            <div class="why-item" data-aos="fade-up" data-aos-delay="80">
+                <div class="why-icon"><i class="fas fa-hand-holding-usd"></i></div>
+                <div>
+                    <h3>Scholarship Assistance</h3>
+                    <p>We actively help students secure scholarships and financial aid, reducing the financial burden of international education significantly.</p>
+                </div>
+            </div>
+            <div class="why-item" data-aos="fade-up" data-aos-delay="0">
+                <div class="why-icon"><i class="fas fa-clock"></i></div>
+                <div>
+                    <h3>End-to-End Support</h3>
+                    <p>From your first counseling session to your pre-departure briefing, we provide comprehensive, personalized support at every stage.</p>
+                </div>
+            </div>
+            <div class="why-item" data-aos="fade-up" data-aos-delay="80">
+                <div class="why-icon"><i class="fas fa-users"></i></div>
+                <div>
+                    <h3>Student Community</h3>
+                    <p>Join a thriving community of 500+ UniMap alumni studying in top institutions across the world, offering mentorship and support.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section class="section testimonial-section" aria-labelledby="testimonials-heading">
+    <div class="container">
+        <div class="center" data-aos="fade-up">
+            <span class="section-label">Student Stories</span>
+            <h2 id="testimonials-heading" class="section-title">What Our Students Say</h2>
+            <p class="section-subtitle">Real experiences from real students who trusted UniMap Consultancy to shape their international education journey.</p>
+        </div>
+
+        <div class="swiper testimonial-swiper" data-aos="fade-up" data-aos-delay="100">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"UniMap Consultancy made my dream of studying in the UK a reality. From university selection to visa approval, their team was incredibly professional and supportive. I received an offer from the University of Hertfordshire within 3 weeks!"</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">R</div>
+                            <div>
+                                <div class="testimonial-name">Rakibul Islam</div>
+                                <div class="testimonial-dest">🇬🇧 University of Hertfordshire, UK</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"I was confused about which country to choose. The counselors at UniMap patiently explained all my options and helped me choose Canada. Now I'm studying at Algonquin College with a part-time job on campus. Best decision of my life!"</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">S</div>
+                            <div>
+                                <div class="testimonial-name">Sadia Akter</div>
+                                <div class="testimonial-dest">🇨🇦 Algonquin College, Canada</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"UniMap helped me secure a 50% scholarship at a Malaysian university. Their SOP writing team is brilliant — I got my visa approved in just 2 weeks. The pre-departure briefing was extremely helpful for a first-time traveler like me."</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">T</div>
+                            <div>
+                                <div class="testimonial-name">Tanvir Ahmed</div>
+                                <div class="testimonial-dest">🇲🇾 HELP University, Malaysia</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"I'm now studying Business Management at Griffith University, Australia. UniMap's visa team was exceptional — they guided me through every document requirement and I got approved on the first attempt. Highly recommend!"</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">F</div>
+                            <div>
+                                <div class="testimonial-name">Farhan Hossain</div>
+                                <div class="testimonial-dest">🇦🇺 Griffith University, Australia</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-slide">
+                    <div class="testimonial-card">
+                        <div class="testimonial-stars">★★★★★</div>
+                        <p class="testimonial-text">"Studying in Denmark was my dream and UniMap made it happen! They helped me with scholarship applications, SOP writing, and the complete visa process. Now I'm at DTU Copenhagen — unbelievable experience!"</p>
+                        <div class="testimonial-author">
+                            <div class="testimonial-avatar">N</div>
+                            <div>
+                                <div class="testimonial-name">Nazmul Karim</div>
+                                <div class="testimonial-dest">🇩🇰 DTU, Copenhagen, Denmark</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </div>
+</section>
+
+<!-- BLOG PREVIEW -->
+<section class="section section-alt" aria-labelledby="blog-preview-heading">
+    <div class="container">
+        <div class="center" data-aos="fade-up">
+            <span class="section-label">Latest Articles</span>
+            <h2 id="blog-preview-heading" class="section-title">Study Abroad Tips & Guides</h2>
+            <p class="section-subtitle">Stay informed with the latest news, tips, and guides about studying abroad from Bangladesh.</p>
+        </div>
+        <div class="grid-3" style="margin-top:48px;">
+            <div class="blog-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="blog-img">
+                    📝
+                    <span class="blog-tag">IELTS Tips</span>
+                </div>
+                <div class="blog-body">
+                    <div class="blog-meta"><i class="fas fa-calendar"></i> January 2025 &nbsp;·&nbsp; <i class="fas fa-clock"></i> 5 min read</div>
+                    <h3><a href="{{ url_for('blog') }}">How to Score 7+ in IELTS: Complete Guide for Bangladeshi Students</a></h3>
+                    <p>IELTS is the gateway to studying abroad. Here's your comprehensive strategy to achieve a band score of 7 or above...</p>
+                    <a href="{{ url_for('blog') }}" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="blog-card" data-aos="fade-up" data-aos-delay="80">
+                <div class="blog-img">
+                    🇨🇦
+                    <span class="blog-tag">Canada</span>
+                </div>
+                <div class="blog-body">
+                    <div class="blog-meta"><i class="fas fa-calendar"></i> February 2025 &nbsp;·&nbsp; <i class="fas fa-clock"></i> 7 min read</div>
+                    <h3><a href="{{ url_for('blog') }}">Canada Study Permit 2025: Requirements, Process & Timeline for Bangladeshis</a></h3>
+                    <p>Everything you need to know about applying for a Canadian Study Permit in 2025, including new Express Entry pathways...</p>
+                    <a href="{{ url_for('blog') }}" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+            <div class="blog-card" data-aos="fade-up" data-aos-delay="160">
+                <div class="blog-img">
+                    💰
+                    <span class="blog-tag">Scholarship</span>
+                </div>
+                <div class="blog-body">
+                    <div class="blog-meta"><i class="fas fa-calendar"></i> March 2025 &nbsp;·&nbsp; <i class="fas fa-clock"></i> 6 min read</div>
+                    <h3><a href="{{ url_for('blog') }}">Top 10 Scholarships for Bangladeshi Students in 2025 – Europe & Beyond</a></h3>
+                    <p>A curated list of the most accessible and high-value scholarships available for Bangladeshi students planning to study in Europe...</p>
+                    <a href="{{ url_for('blog') }}" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="center" style="margin-top:36px;" data-aos="fade-up">
+            <a href="{{ url_for('blog') }}" class="btn-primary">Read All Articles <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta-section" aria-labelledby="cta-heading">
+    <div class="container" style="position:relative;z-index:2;">
+        <div data-aos="zoom-in">
+            <h2 id="cta-heading">Ready to Begin Your Global Education Journey?</h2>
+            <p>Join 500+ successful students who trusted UniMap Consultancy to guide them to top universities worldwide. Your dream is one step away.</p>
+            <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+                <a href="{{ url_for('apply') }}" class="btn-white">
+                    <i class="fas fa-paper-plane"></i> Apply Now – It's Free
+                </a>
+                <a href="https://wa.me/8801766357703" target="_blank" class="btn-outline" style="color:var(--white);border-color:rgba(255,255,255,0.4);">
+                    <i class="fab fa-whatsapp"></i> WhatsApp Us
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT PREVIEW -->
+<section class="section" aria-labelledby="contact-preview-heading">
+    <div class="container">
+        <div class="center" data-aos="fade-up">
+            <span class="section-label">Get In Touch</span>
+            <h2 id="contact-preview-heading" class="section-title">Visit Our Office</h2>
+            <p class="section-subtitle">Our expert counselors are ready to guide you. Visit us, call us, or drop a message — we're just a click away.</p>
+        </div>
+        <div class="grid-3" style="margin-top:48px;">
+            <div class="contact-card" data-aos="fade-up" data-aos-delay="0">
+                <div class="contact-card-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div>
+                    <h3>Office Address</h3>
+                    <p>House No #12, Road No# 04, Vatara Kali Mondir Road, Vatara-1212, Dhaka, Bangladesh</p>
+                </div>
+            </div>
+            <div class="contact-card" data-aos="fade-up" data-aos-delay="80">
+                <div class="contact-card-icon"><i class="fas fa-phone-alt"></i></div>
+                <div>
+                    <h3>Phone / WhatsApp</h3>
+                    <a href="tel:+8801766357703">+880 1766357703</a>
+                    <br><a href="https://wa.me/8801766357703" style="color:var(--red);">WhatsApp Now →</a>
+                </div>
+            </div>
+            <div class="contact-card" data-aos="fade-up" data-aos-delay="160">
+                <div class="contact-card-icon"><i class="fas fa-envelope"></i></div>
+                <div>
+                    <h3>Email Us</h3>
+                    <a href="mailto:unimapconsultancybd@gmail.com">unimapconsultancybd@gmail.com</a><br>
+                    <a href="mailto:apply.unimap@gmail.com">apply.unimap@gmail.com</a>
+                </div>
+            </div>
+        </div>
+        <div class="center" style="margin-top:36px;">
+            <a href="{{ url_for('contact') }}" class="btn-primary">Contact Us <i class="fas fa-arrow-right"></i></a>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

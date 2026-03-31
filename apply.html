@@ -1,0 +1,192 @@
+{% extends "base.html" %}
+
+{% block title %}Apply Now – Start Your Study Abroad Journey | UniMap Consultancy{% endblock %}
+{% block meta_description %}Apply now with UniMap Consultancy Bangladesh. Start your free study abroad consultation today. Study in UK, Canada, Australia, Europe or Malaysia with expert guidance.{% endblock %}
+
+{% block content %}
+
+<!-- PAGE HERO -->
+<section class="apply-hero page-hero">
+    <div class="container" style="position:relative;z-index:2;">
+        <div class="breadcrumb">
+            <a href="{{ url_for('home') }}">Home</a>
+            <i class="fas fa-chevron-right" style="font-size:0.7rem;"></i>
+            <span>Apply Now</span>
+        </div>
+        <h1>Begin Your Global Education Journey</h1>
+        <p>Fill out the form below and our expert counselors will contact you within 24 hours to begin your personalized study abroad roadmap — completely free of charge.</p>
+    </div>
+</section>
+
+<!-- APPLY SECTION -->
+<section class="section">
+    <div class="container">
+        <div style="display:grid;grid-template-columns:1fr 1.5fr;gap:48px;align-items:start;">
+
+            <!-- Why Apply -->
+            <div data-aos="fade-right">
+                <span class="section-label">Why Apply with UniMap?</span>
+                <h2 style="font-size:1.8rem;margin-bottom:20px;">Your Dream University is Waiting</h2>
+                <p style="color:var(--text-light);margin-bottom:28px;">Thousands of Bangladeshi students have trusted UniMap Consultancy to guide them through their study abroad journey. Here's what you get when you apply with us:</p>
+
+                <div style="display:flex;flex-direction:column;gap:16px;margin-bottom:36px;">
+                    {% for benefit in [
+                        ("fas fa-user-graduate", "Free Personalized Counseling", "One-on-one session with a certified education consultant — completely free."),
+                        ("fas fa-university", "University Shortlisting", "We shortlist the best universities based on your profile and goals."),
+                        ("fas fa-medal", "Scholarship Identification", "We find all available scholarships you're eligible for to reduce costs."),
+                        ("fas fa-passport", "98% Visa Success", "Our expert visa team ensures your application is flawless."),
+                        ("fas fa-headset", "24/7 Support", "WhatsApp us anytime — our team is always available to help."),
+                    ] %}
+                    <div style="display:flex;gap:14px;align-items:flex-start;padding:16px;background:var(--light);border-radius:var(--radius);">
+                        <div style="width:42px;height:42px;min-width:42px;background:rgba(204,0,0,0.1);border-radius:10px;display:flex;align-items:center;justify-content:center;color:var(--red);">
+                            <i class="{{ benefit[0] }}"></i>
+                        </div>
+                        <div>
+                            <strong style="display:block;font-size:0.9rem;">{{ benefit[1] }}</strong>
+                            <span style="font-size:0.82rem;color:var(--text-light);">{{ benefit[2] }}</span>
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+
+                <!-- Contact Info -->
+                <div style="background:var(--dark);border-radius:var(--radius-lg);padding:24px;color:rgba(255,255,255,0.8);">
+                    <h3 style="color:var(--white);font-size:1rem;margin-bottom:16px;">📞 Need Immediate Help?</h3>
+                    <a href="tel:+8801766357703" style="display:flex;align-items:center;gap:10px;color:rgba(255,255,255,0.8);margin-bottom:10px;font-size:0.9rem;">
+                        <i class="fas fa-phone" style="color:var(--red);"></i> +880 1766357703
+                    </a>
+                    <a href="https://wa.me/8801766357703" target="_blank" style="display:flex;align-items:center;gap:10px;color:#25d366;font-size:0.9rem;font-weight:600;">
+                        <i class="fab fa-whatsapp"></i> WhatsApp Us Now
+                    </a>
+                </div>
+            </div>
+
+            <!-- Application Form -->
+            <div data-aos="fade-left">
+                <div class="contact-form-wrap">
+                    <h2 style="font-size:1.6rem;margin-bottom:8px;">Free Application Form</h2>
+                    <p style="font-size:0.88rem;color:var(--text-light);margin-bottom:28px;">All fields marked with * are required. We'll get back to you within 24 hours.</p>
+
+                    <form method="POST" action="{{ url_for('apply') }}">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fname">First Name *</label>
+                                <input type="text" id="fname" name="fname" placeholder="First name" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lname">Last Name *</label>
+                                <input type="text" id="lname" name="lname" placeholder="Last name" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="email">Email Address *</label>
+                                <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone / WhatsApp *</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+880 XXXXXXXXXX" required>
+                            </div>
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="dob">Date of Birth</label>
+                                <input type="date" id="dob" name="dob">
+                            </div>
+                            <div class="form-group">
+                                <label for="nationality">Nationality *</label>
+                                <input type="text" id="nationality" name="nationality" placeholder="Bangladeshi" value="Bangladeshi" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="education">Highest Education Level *</label>
+                            <select id="education" name="education" required>
+                                <option value="">-- Select Level --</option>
+                                <option>SSC / O-Level</option>
+                                <option>HSC / A-Level</option>
+                                <option>Diploma</option>
+                                <option>Bachelor's Degree</option>
+                                <option>Master's Degree</option>
+                                <option>PhD</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="study_level">Applying For *</label>
+                            <select id="study_level" name="study_level" required>
+                                <option value="">-- Study Level --</option>
+                                <option>Foundation / Pre-University</option>
+                                <option>Bachelor's Degree (Undergraduate)</option>
+                                <option>Master's Degree (Postgraduate)</option>
+                                <option>PhD / Research</option>
+                                <option>Diploma / Certificate</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="country">Preferred Study Destination *</label>
+                            <select id="country" name="country" required>
+                                <option value="">-- Select Country --</option>
+                                <option>🇬🇧 United Kingdom</option>
+                                <option>🇨🇦 Canada</option>
+                                <option>🇦🇺 Australia</option>
+                                <option>🇩🇰 Denmark</option>
+                                <option>🇫🇮 Finland</option>
+                                <option>🇸🇪 Sweden</option>
+                                <option>🇳🇱 Netherlands</option>
+                                <option>🇲🇹 Malta</option>
+                                <option>🇨🇾 Cyprus</option>
+                                <option>🇲🇾 Malaysia</option>
+                                <option>Not sure yet — need guidance</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="ielts">IELTS / English Test Score</label>
+                            <select id="ielts" name="ielts">
+                                <option value="">-- Select Score (if available) --</option>
+                                <option>IELTS 4.5 or below</option>
+                                <option>IELTS 5.0 – 5.5</option>
+                                <option>IELTS 6.0 – 6.5</option>
+                                <option>IELTS 7.0+</option>
+                                <option>PTE (Pearson)</option>
+                                <option>TOEFL</option>
+                                <option>Not yet taken</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="intake">Preferred Intake</label>
+                            <select id="intake" name="intake">
+                                <option>September / October 2025</option>
+                                <option>January / February 2026</option>
+                                <option>May / June 2026</option>
+                                <option>September / October 2026</option>
+                                <option>Not sure yet</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="how_hear">How did you hear about us?</label>
+                            <select id="how_hear" name="how_hear">
+                                <option>Google Search</option>
+                                <option>Facebook / Social Media</option>
+                                <option>Friend / Family Referral</option>
+                                <option>YouTube</option>
+                                <option>Walk-in to Office</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Additional Information / Questions</label>
+                            <textarea id="message" name="message" placeholder="Tell us about your academic background, career goals, or any specific questions you have..."></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width:100%;justify-content:center;border:none;padding:16px;font-size:1rem;">
+                            <i class="fas fa-paper-plane"></i> Submit My Application – It's Free!
+                        </button>
+                        <p style="text-align:center;font-size:0.78rem;color:var(--gray);margin-top:12px;">
+                            <i class="fas fa-lock"></i> Your information is 100% secure and will never be shared with third parties.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}

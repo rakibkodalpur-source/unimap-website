@@ -1,0 +1,500 @@
+{% extends "base.html" %}
+
+{% block title %}Study Destinations – UK, Canada, Australia, Europe, Malaysia | UniMap Consultancy{% endblock %}
+{% block meta_description %}Explore top study destinations from Bangladesh. Study in UK, Canada, Australia, Denmark, Finland, Sweden, Netherlands, Malta, Cyprus & Malaysia with UniMap Consultancy.{% endblock %}
+
+{% block content %}
+
+<!-- PAGE HERO -->
+<section class="page-hero">
+    <div class="container" style="position:relative;z-index:2;">
+        <div class="breadcrumb">
+            <a href="{{ url_for('home') }}">Home</a>
+            <i class="fas fa-chevron-right" style="font-size:0.7rem;"></i>
+            <span>Destinations</span>
+        </div>
+        <h1>Study Destinations</h1>
+        <p>Explore the world's best study destinations and find your perfect academic home with UniMap Consultancy's expert guidance.</p>
+    </div>
+</section>
+
+<!-- DESTINATION TABS -->
+<section class="section section-alt" style="padding:40px 0;">
+    <div class="container">
+        <div class="dest-tabs" id="destTabs">
+            <button class="dest-tab active" data-tab="uk">🇬🇧 UK</button>
+            <button class="dest-tab" data-tab="canada">🇨🇦 Canada</button>
+            <button class="dest-tab" data-tab="australia">🇦🇺 Australia</button>
+            <button class="dest-tab" data-tab="europe">🇪🇺 Europe</button>
+            <button class="dest-tab" data-tab="malaysia">🇲🇾 Malaysia</button>
+        </div>
+    </div>
+</section>
+
+<!-- ============ UK ============ -->
+<section id="uk" class="tab-content section">
+    <div class="container">
+        <div class="dest-info-card" data-aos="fade-up">
+            <div class="dest-info-header">
+                <span class="flag">🇬🇧</span>
+                <div>
+                    <h2>Study in United Kingdom</h2>
+                    <p>Home to the world's oldest and most prestigious universities</p>
+                </div>
+            </div>
+            <div class="dest-info-body">
+                <div class="dest-info-grid">
+                    <div class="dest-stat">
+                        <div class="dest-stat-value">£10K–£38K</div>
+                        <div class="dest-stat-label">Annual Tuition Fees</div>
+                    </div>
+                    <div class="dest-stat">
+                        <div class="dest-stat-value">20 hrs/week</div>
+                        <div class="dest-stat-label">Part-time Work Allowed</div>
+                    </div>
+                    <div class="dest-stat">
+                        <div class="dest-stat-value">2–3 Years</div>
+                        <div class="dest-stat-label">Post-Study Work Visa</div>
+                    </div>
+                </div>
+
+                <h3>Why Study in the UK from Bangladesh?</h3>
+                <p>The United Kingdom is home to some of the world's most prestigious universities — Oxford, Cambridge, Imperial College, UCL, and many more. For Bangladeshi students, studying in the UK offers internationally recognized qualifications, exposure to a multicultural society, and exceptional career opportunities.</p>
+                <p>The UK's Graduate Route visa allows international students to stay in the UK for up to 2 years (3 years for PhD graduates) after completing their degree, giving you ample time to find work and build a career.</p>
+
+                <h3>Benefits of Studying in UK</h3>
+                <ul>
+                    <li>World-class universities ranked among the global top 10</li>
+                    <li>Shorter course duration (3 years for BSc, 1 year for MSc) — saving time and money</li>
+                    <li>Graduate Route Visa: 2-year post-study work permission</li>
+                    <li>Part-time work: Up to 20 hours/week during term, full-time during vacations</li>
+                    <li>Rich cultural experience and vibrant student communities</li>
+                    <li>English-medium instruction — no language barrier</li>
+                    <li>Strong Bangladeshi diaspora community for support</li>
+                </ul>
+
+                <h3>Top Universities in UK</h3>
+                <ul>
+                    <li>University of Oxford & University of Cambridge</li>
+                    <li>Imperial College London, UCL, King's College London</li>
+                    <li>University of Manchester, University of Edinburgh</li>
+                    <li>University of Hertfordshire, Coventry University</li>
+                    <li>London Metropolitan University, University of Bedfordshire</li>
+                    <li>Middlesex University, Brunel University London</li>
+                </ul>
+
+                <h3>Post-Study Work Opportunities</h3>
+                <p>The UK Graduate Route Visa is one of the most attractive post-study work opportunities globally. After completing your degree, you can work in any sector in the UK for 2 years (3 for PhD students) without needing employer sponsorship. The UK average graduate salary starts at £25,000–£35,000 per year.</p>
+
+                <h3>IELTS Requirement</h3>
+                <ul>
+                    <li>Undergraduate programs: IELTS 5.5 – 6.5 overall</li>
+                    <li>Postgraduate programs: IELTS 6.0 – 7.0 overall</li>
+                    <li>Some universities accept PTE, TOEFL as alternatives</li>
+                </ul>
+
+                <div style="margin-top:28px;">
+                    <a href="{{ url_for('apply') }}" class="btn-primary">Apply for UK Study <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ CANADA ============ -->
+<section id="canada" class="tab-content section" style="display:none;">
+    <div class="container">
+        <div class="dest-info-card" data-aos="fade-up">
+            <div class="dest-info-header">
+                <span class="flag">🇨🇦</span>
+                <div>
+                    <h2>Study in Canada</h2>
+                    <p>Multicultural, welcoming, and a pathway to permanent residency</p>
+                </div>
+            </div>
+            <div class="dest-info-body">
+                <div class="dest-info-grid">
+                    <div class="dest-stat">
+                        <div class="dest-stat-value">CAD 15K–40K</div>
+                        <div class="dest-stat-label">Annual Tuition Fees</div>
+                    </div>
+                    <div class="dest-stat">
+                        <div class="dest-stat-value">20 hrs/week</div>
+                        <div class="dest-stat-label">Part-time Work Allowed</div>
+                    </div>
+                    <div class="dest-stat">
+                        <div class="dest-stat-value">Up to 3 Years</div>
+                        <div class="dest-stat-label">PGWP Duration</div>
+                    </div>
+                </div>
+
+                <h3>Why Study in Canada from Bangladesh?</h3>
+                <p>Canada is one of the most preferred destinations for Bangladeshi students seeking high-quality education with a clear immigration pathway. With its multicultural society, excellent universities, and the Post-Graduate Work Permit (PGWP) program, Canada offers one of the best return on investment for international students.</p>
+
+                <h3>Benefits of Studying in Canada</h3>
+                <ul>
+                    <li>Post-Graduate Work Permit (PGWP) up to 3 years</li>
+                    <li>Pathway to Canadian Permanent Residency (PR) through Express Entry</li>
+                    <li>Part-time work: 20 hours/week during studies, full-time during breaks</li>
+                    <li>Multicultural society — welcoming to students from Bangladesh</li>
+                    <li>World-class universities with globally recognized degrees</li>
+                    <li>Co-op and internship opportunities built into programs</li>
+                    <li>Universal healthcare coverage for students in most provinces</li>
+                </ul>
+
+                <h3>Top Universities & Colleges in Canada</h3>
+                <ul>
+                    <li>University of Toronto, University of British Columbia (UBC)</li>
+                    <li>McGill University, University of Waterloo</li>
+                    <li>Algonquin College, Seneca College, Humber College</li>
+                    <li>Conestoga College, Centennial College</li>
+                    <li>BCIT, NAIT, SAIT — top polytechnic institutions</li>
+                </ul>
+
+                <h3>Post-Study Work & PR Pathway</h3>
+                <p>The Canadian Post-Graduate Work Permit (PGWP) allows international graduates to work in Canada for a period equal to the length of their study program, up to a maximum of 3 years. After working in Canada, you can apply for PR through Express Entry (CEC), Provincial Nominee Programs (PNP), or the Atlantic Immigration Program.</p>
+
+                <h3>IELTS Requirement</h3>
+                <ul>
+                    <li>Undergraduate: IELTS 6.0 overall (no band below 5.5)</li>
+                    <li>Postgraduate: IELTS 6.5 overall (no band below 6.0)</li>
+                    <li>Colleges may accept IELTS 5.5 with academic upgrading</li>
+                </ul>
+
+                <div style="margin-top:28px;">
+                    <a href="{{ url_for('apply') }}" class="btn-primary">Apply for Canada Study <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ AUSTRALIA ============ -->
+<section id="australia" class="tab-content section" style="display:none;">
+    <div class="container">
+        <div class="dest-info-card" data-aos="fade-up">
+            <div class="dest-info-header">
+                <span class="flag">🇦🇺</span>
+                <div>
+                    <h2>Study in Australia</h2>
+                    <p>World-class education, beautiful lifestyle, and incredible career prospects</p>
+                </div>
+            </div>
+            <div class="dest-info-body">
+                <div class="dest-info-grid">
+                    <div class="dest-stat">
+                        <div class="dest-stat-value">AUD 20K–45K</div>
+                        <div class="dest-stat-label">Annual Tuition Fees</div>
+                    </div>
+                    <div class="dest-stat">
+                        <div class="dest-stat-value">48 hrs/fortnight</div>
+                        <div class="dest-stat-label">Part-time Work</div>
+                    </div>
+                    <div class="dest-stat">
+                        <div class="dest-stat-value">2–6 Years</div>
+                        <div class="dest-stat-label">Post-Study Work Visa</div>
+                    </div>
+                </div>
+
+                <h3>Why Study in Australia from Bangladesh?</h3>
+                <p>Australia is a top choice for Bangladeshi students thanks to its world-class universities, vibrant multicultural culture, and generous post-study work rights. The Temporary Graduate Visa (subclass 485) allows students to stay and work in Australia for 2–6 years after graduation.</p>
+
+                <h3>Benefits of Studying in Australia</h3>
+                <ul>
+                    <li>7 of the world's top 100 universities are in Australia</li>
+                    <li>Temporary Graduate Visa (485) — 2 to 6 years post-study work</li>
+                    <li>Work rights: 48 hours per fortnight during study</li>
+                    <li>Pathway to Australian PR through skilled migration</li>
+                    <li>High quality of life — safety, clean environment, beautiful cities</li>
+                    <li>Strong Bangladeshi community for social support</li>
+                    <li>Diverse range of courses at universities, TAFEs, and institutes</li>
+                </ul>
+
+                <h3>Top Universities in Australia</h3>
+                <ul>
+                    <li>University of Melbourne, Australian National University (ANU)</li>
+                    <li>University of Sydney, University of Queensland</li>
+                    <li>Monash University, UNSW Sydney, University of Adelaide</li>
+                    <li>RMIT University, Griffith University, Deakin University</li>
+                    <li>Charles Darwin University, Federation University</li>
+                </ul>
+
+                <h3>Post-Study Work & PR</h3>
+                <p>Australia's Temporary Graduate visa (subclass 485) lets graduates work for 2–4 years in most cities and up to 6 years in regional areas. Skilled migrants can then apply for PR through the General Skilled Migration (GSM) program, SkillSelect, or State Nomination.</p>
+
+                <div style="margin-top:28px;">
+                    <a href="{{ url_for('apply') }}" class="btn-primary">Apply for Australia Study <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ EUROPE ============ -->
+<section id="europe" class="tab-content section" style="display:none;">
+    <div class="container">
+        <h2 class="section-title" data-aos="fade-up" style="margin-bottom:40px;">Study in Europe</h2>
+
+        <!-- Denmark -->
+        <div class="dest-info-card" style="margin-bottom:32px;" data-aos="fade-up">
+            <div class="dest-info-header">
+                <span class="flag">🇩🇰</span>
+                <div><h2>Study in Denmark</h2><p>Innovation, sustainability, and top engineering programs</p></div>
+            </div>
+            <div class="dest-info-body">
+                <div class="dest-info-grid">
+                    <div class="dest-stat"><div class="dest-stat-value">DKK 45K–120K</div><div class="dest-stat-label">Annual Tuition Fees</div></div>
+                    <div class="dest-stat"><div class="dest-stat-value">20 hrs/week</div><div class="dest-stat-label">Work Allowance</div></div>
+                    <div class="dest-stat"><div class="dest-stat-value">2 Years</div><div class="dest-stat-label">Job Seeker Permit</div></div>
+                </div>
+                <h3>Why Study in Denmark?</h3>
+                <ul>
+                    <li>DTU Copenhagen — one of Europe's top engineering universities</li>
+                    <li>Strong focus on innovation, sustainability, and green technology</li>
+                    <li>High living standards and excellent student quality of life</li>
+                    <li>Job Seeker Visa: stay 2 years after graduation to find work</li>
+                    <li>English-taught programs at bachelor's and master's level</li>
+                    <li>Part-time work: 20 hours/week during studies</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Finland -->
+        <div class="dest-info-card" style="margin-bottom:32px;" data-aos="fade-up">
+            <div class="dest-info-header">
+                <span class="flag">🇫🇮</span>
+                <div><h2>Study in Finland</h2><p>The world's best education system — now open for international students</p></div>
+            </div>
+            <div class="dest-info-body">
+                <div class="dest-info-grid">
+                    <div class="dest-stat"><div class="dest-stat-value">€8K–€18K</div><div class="dest-stat-label">Annual Tuition Fees</div></div>
+                    <div class="dest-stat"><div class="dest-stat-value">25 hrs/week</div><div class="dest-stat-label">Work Allowance</div></div>
+                    <div class="dest-stat"><div class="dest-stat-value">1 Year</div><div class="dest-stat-label">Job Search Permit</div></div>
+                </div>
+                <h3>Why Study in Finland?</h3>
+                <ul>
+                    <li>Consistently rated world's happiest country — amazing quality of life</li>
+                    <li>Aalto University and University of Helsinki — globally top-ranked</li>
+                    <li>Strong scholarships available for international students</li>
+                    <li>English-taught master's programs in technology and business</li>
+                    <li>Free-time oriented culture with excellent work-life balance</li>
+                    <li>1-year job search permit after graduation to find employment in EU</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Sweden -->
+        <div class="dest-info-card" style="margin-bottom:32px;" data-aos="fade-up">
+            <div class="dest-info-header">
+                <span class="flag">🇸🇪</span>
+                <div><h2>Study in Sweden</h2><p>Innovation meets sustainability in a student-friendly environment</p></div>
+            </div>
+            <div class="dest-info-body">
+                <div class="dest-info-grid">
+                    <div class="dest-stat"><div class="dest-stat-value">SEK 80K–195K</div><div class="dest-stat-label">Annual Tuition Fees</div></div>
+                    <div class="dest-stat"><div class="dest-stat-value">No limit</div><div class="dest-stat-label">Work During Studies</div></div>
+                    <div class="dest-stat"><div class="dest-stat-value">1 Year</div><div class="dest-stat-label">Job Search Permit</div></div>
+                </div>
+                <h3>Why Study in Sweden?</h3>
+                <ul>
+                    <li>No working hour limit during studies — maximum flexibility</li>
+                    <li>KTH Royal Institute of Technology, Karolinska — world-class</li>
+                    <li>English-taught master's programs across all disciplines</li>
+                    <li>Strong focus on sustainability, tech, and creative industries</li>
+                    <li>Swedish Institute scholarships available for deserving students</li>
+                    <li>Post-graduation job search permit for 1 year in Sweden</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Netherlands -->
+        <div class="dest-info-card" style="margin-bottom:32px;" data-aos="fade-up">
+            <div class="dest-info-header">
+                <span class="flag">🇳🇱</span>
+                <div><h2>Study in Netherlands</h2><p>Europe's most English-friendly country with 1,900+ English programs</p></div>
+            </div>
+            <div class="dest-info-body">
+                <div class="dest-info-grid">
+                    <div class="dest-stat"><div class="dest-stat-value">€8K–€20K</div><div class="dest-stat-label">Annual Tuition Fees</div></div>
+                    <div class="dest-stat"><div class="dest-stat-value">16 hrs/week</div><div class="dest-stat-label">Work Allowance</div></div>
+                    <div class="dest-stat"><div class="dest-stat-value">1 Year</div><div class="dest-stat-label">Orientation Permit</div></div>
+                </div>
+                <h3>Why Study in the Netherlands?</h3>
+                <ul>
+                    <li>1,900+ English-taught programs — the highest in continental Europe</li>
+                    <li>University of Amsterdam, TU Delft — globally top-ranked institutions</li>
+                    <li>Dutch Orientation Year Visa — 1 year to find work after graduation</li>
+                    <li>Thriving tech, logistics, and finance job market</li>
+                    <li>Central European location — easy to travel across Europe</li>
+                    <li>Tolerant, open, and progressive student society</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Malta -->
+        <div class="dest-info-card" style="margin-bottom:32px;" data-aos="fade-up">
+            <div class="dest-info-header">
+                <span class="flag">🇲🇹</span>
+                <div><h2>Study in Malta</h2><p>Affordable EU education in an English-speaking Mediterranean gem</p></div>
+            </div>
+            <div class="dest-info-body">
+                <div class="dest-info-grid">
+                    <div class="dest-stat"><div class="dest-stat-value">€5K–€14K</div><div class="dest-stat-label">Annual Tuition Fees</div></div>
+                    <div class="dest-stat"><div class="dest-stat-value">20 hrs/week</div><div class="dest-stat-label">Work Allowance</div></div>
+                    <div class="dest-stat"><div class="dest-stat-value">EU Access</div><div class="dest-stat-label">Post-Study Benefit</div></div>
+                </div>
+                <h3>Why Study in Malta?</h3>
+                <ul>
+                    <li>EU member state with English as an official language</li>
+                    <li>University of Malta — government-backed, affordable quality education</li>
+                    <li>Safe, sunny Mediterranean island with a welcoming culture</li>
+                    <li>Lower tuition fees compared to other EU countries</li>
+                    <li>Growing financial services, gaming, and tech industry</li>
+                    <li>EU degree recognition — valued across 27 EU member states</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Cyprus -->
+        <div class="dest-info-card" data-aos="fade-up">
+            <div class="dest-info-header">
+                <span class="flag">🇨🇾</span>
+                <div><h2>Study in Cyprus</h2><p>EU-standard education with affordable Mediterranean living</p></div>
+            </div>
+            <div class="dest-info-body">
+                <div class="dest-info-grid">
+                    <div class="dest-stat"><div class="dest-stat-value">€5K–€12K</div><div class="dest-stat-label">Annual Tuition Fees</div></div>
+                    <div class="dest-stat"><div class="dest-stat-value">20 hrs/week</div><div class="dest-stat-label">Work Allowance</div></div>
+                    <div class="dest-stat"><div class="dest-stat-value">Low Cost</div><div class="dest-stat-label">Living Expenses</div></div>
+                </div>
+                <h3>Why Study in Cyprus?</h3>
+                <ul>
+                    <li>European Union member with globally recognized degrees</li>
+                    <li>Very affordable tuition and living costs compared to Western Europe</li>
+                    <li>University of Cyprus, European University Cyprus — top regional institutions</li>
+                    <li>English-medium programs in business, IT, law, and health sciences</li>
+                    <li>Safe and peaceful island environment — ideal for focused study</li>
+                    <li>Growing international student community with diverse culture</li>
+                </ul>
+                <div style="margin-top:28px;">
+                    <a href="{{ url_for('apply') }}" class="btn-primary">Apply for Europe Study <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- ============ MALAYSIA ============ -->
+<section id="malaysia" class="tab-content section" style="display:none;">
+    <div class="container">
+        <div class="dest-info-card" data-aos="fade-up">
+            <div class="dest-info-header">
+                <span class="flag">🇲🇾</span>
+                <div>
+                    <h2>Study in Malaysia</h2>
+                    <p>Affordable, Muslim-friendly, and globally recognized degrees in Southeast Asia</p>
+                </div>
+            </div>
+            <div class="dest-info-body">
+                <div class="dest-info-grid">
+                    <div class="dest-stat">
+                        <div class="dest-stat-value">MYR 15K–60K</div>
+                        <div class="dest-stat-label">Annual Tuition Fees</div>
+                    </div>
+                    <div class="dest-stat">
+                        <div class="dest-stat-value">20 hrs/week</div>
+                        <div class="dest-stat-label">Part-time Work</div>
+                    </div>
+                    <div class="dest-stat">
+                        <div class="dest-stat-value">Affordable</div>
+                        <div class="dest-stat-label">Living Costs</div>
+                    </div>
+                </div>
+
+                <h3>Why Study in Malaysia from Bangladesh?</h3>
+                <p>Malaysia is one of the most accessible and affordable study abroad destinations for Bangladeshi students. As a Muslim-majority country with a vibrant multicultural society, Malaysia offers Bangladeshi students a comfortable and familiar cultural environment while providing world-class education.</p>
+
+                <h3>Benefits of Studying in Malaysia</h3>
+                <ul>
+                    <li>Muslim-friendly country with Halal food readily available</li>
+                    <li>Affordable tuition fees compared to UK, Canada, or Australia</li>
+                    <li>Globally recognized degrees — UK twinning programs available</li>
+                    <li>English-medium instruction at all major universities</li>
+                    <li>Low cost of living — one of the most affordable in Asia</li>
+                    <li>Vibrant Bangladeshi student community for support</li>
+                    <li>Tropical climate and culturally similar environment</li>
+                    <li>Gateway to Southeast Asian job market post-graduation</li>
+                </ul>
+
+                <h3>Top Universities in Malaysia</h3>
+                <ul>
+                    <li>University of Malaya (UM) — Southeast Asia's top university</li>
+                    <li>Universiti Putra Malaysia (UPM), Universiti Kebangsaan Malaysia (UKM)</li>
+                    <li>HELP University, INTI International University</li>
+                    <li>Taylor's University, Sunway University, Limkokwing University</li>
+                    <li>Asia Pacific University (APU), UCSI University</li>
+                </ul>
+
+                <h3>Scholarships & Financial Aid</h3>
+                <p>Malaysia is one of the most scholarship-rich destinations for Bangladeshi students. Many private universities offer 20–70% tuition waivers and merit scholarships. The Malaysian government also offers scholarships for international students through MARA and other agencies.</p>
+
+                <h3>Post-Study Opportunities</h3>
+                <p>Graduates from Malaysian universities can apply for a post-study work authorization to work in Malaysia's growing economy. Malaysia's Multimedia Super Corridor (MSC) provides excellent opportunities in tech, finance, and business sectors for graduates.</p>
+
+                <div style="margin-top:28px;">
+                    <a href="{{ url_for('apply') }}" class="btn-primary">Apply for Malaysia Study <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+    <div class="container" style="position:relative;z-index:2;">
+        <div data-aos="zoom-in">
+            <h2>Not Sure Which Country is Right for You?</h2>
+            <p>Our expert counselors will evaluate your profile and recommend the best destination for your goals and budget. Book a free session today!</p>
+            <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap;">
+                <a href="{{ url_for('apply') }}" class="btn-white"><i class="fas fa-paper-plane"></i> Get Free Counseling</a>
+                <a href="{{ url_for('contact') }}" class="btn-outline" style="color:var(--white);border-color:rgba(255,255,255,0.4);">
+                    <i class="fas fa-phone"></i> Call Us Now
+                </a>
+            </div>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
+
+{% block extra_scripts %}
+<script>
+// Tab switching for destinations
+const tabs = document.querySelectorAll('.dest-tab');
+const contents = document.querySelectorAll('.tab-content');
+
+tabs.forEach(tab => {
+    tab.addEventListener('click', () => {
+        tabs.forEach(t => t.classList.remove('active'));
+        tab.classList.add('active');
+        const targetId = tab.dataset.tab;
+        contents.forEach(c => {
+            c.style.display = c.id === targetId ? 'block' : 'none';
+        });
+        // Scroll to content
+        const target = document.getElementById(targetId);
+        if (target) {
+            window.scrollTo({ top: target.offsetTop - 120, behavior: 'smooth' });
+        }
+    });
+});
+
+// Handle hash on page load
+const hash = window.location.hash.substring(1);
+if (hash) {
+    const matchTab = document.querySelector(`.dest-tab[data-tab="${hash}"]`) ||
+                     document.querySelector(`.dest-tab[data-tab="europe"]`);
+    if (matchTab) matchTab.click();
+}
+</script>
+{% endblock %}
